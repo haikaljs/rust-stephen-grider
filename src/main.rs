@@ -16,7 +16,7 @@ fn main() {
     let suits = ["Hearts", "Spades", "Diamonds"];
     let values = ["Ace", "Two", "Three"];
 
-    let cards = vec![];
+    let mut cards = vec![];
 
     for suit in suits {
         for value in values {
@@ -25,7 +25,7 @@ fn main() {
         }
     }
 
-    let deck = Deck { cards: vec![] };
+    let deck = Deck { cards };
 
-    println!("Heres your deck: {:?}", deck)
+    println!("Heres your deck: {:#?}", deck)
 }
