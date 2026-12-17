@@ -12,8 +12,9 @@ struct Deck {
     cards: Vec<String>,
 }
 
-fn main() {
-    let suits = ["Hearts", "Spades", "Diamonds"];
+impl Deck {
+    fn new() -> Self {
+          let suits = ["Hearts", "Spades", "Diamonds"];
     let values = ["Ace", "Two", "Three"];
 
     let mut cards = vec![];
@@ -26,6 +27,14 @@ fn main() {
     }
 
     let deck = Deck { cards };
+    return deck;
 
+    }
+}
+
+fn main() {
+
+    let deck = Deck::new();
+  
     println!("Heres your deck: {:#?}", deck)
 }
